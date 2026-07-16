@@ -1,0 +1,204 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "1. First Swing"
+            ],
+            "properties": {
+              "class": "level",
+              "id": "level-name"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Swings: 0 / Par 1"
+            ],
+            "properties": {
+              "class": "info",
+              "id": "swings"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Targets: 0/1"
+            ],
+            "properties": {
+              "class": "info",
+              "id": "targets"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "0:00"
+            ],
+            "properties": {
+              "class": "timer",
+              "id": "timer"
+            },
+            "dataUid": "uid-6"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "backgroundColor": "rgba(0,0,0,0.7)",
+        "borderRadius": 6,
+        "padding": "4",
+        "flexDirection": "row",
+        "gap": "12",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "borderWidth": "1",
+        "borderColor": "#00aaff"
+      }
+    },
+    "level": {
+      "content": {
+        "fontSize": "10",
+        "color": "#00ffff",
+        "fontWeight": "bold"
+      }
+    },
+    "info": {
+      "content": {
+        "fontSize": "10",
+        "color": "#ccddee"
+      }
+    },
+    "timer": {
+      "content": {
+        "fontSize": "10",
+        "color": "#aabbdd"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 33,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "level": {
+      "start": {
+        "line": 13,
+        "column": 4
+      },
+      "end": {
+        "line": 13,
+        "column": 10
+      }
+    },
+    "info": {
+      "start": {
+        "line": 18,
+        "column": 4
+      },
+      "end": {
+        "line": 18,
+        "column": 9
+      }
+    },
+    "timer": {
+      "start": {
+        "line": 22,
+        "column": 4
+      },
+      "end": {
+        "line": 22,
+        "column": 10
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 27,
+        "column": 2
+      },
+      "end": {
+        "line": 32,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 28,
+        "column": 4
+      },
+      "end": {
+        "line": 28,
+        "column": 61
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 29,
+        "column": 4
+      },
+      "end": {
+        "line": 29,
+        "column": 59
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 30,
+        "column": 4
+      },
+      "end": {
+        "line": 30,
+        "column": 55
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 31,
+        "column": 4
+      },
+      "end": {
+        "line": 31,
+        "column": 46
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+<panel>
+  <style>
+    .root {
+      background-color: rgba(0,4,20,0.92);
+      border-radius: 12;
+      padding: 12;
+      flex-direction: column;
+      gap: 3;
+      align-items: center;
+      border-width: 2;
+      border-color: #ffcc00;
+    }
+    .title {
+      font-size: 18;
+      color: #ffcc00;
+      font-weight: bold;
+    }
+    .ach {
+      font-size: 8;
+      color: #ccddee;
+      width: 100%;
+      padding-left: 6;
+      padding-right: 6;
+    }
+    .btn-back {
+      font-size: 10;
+      color: #88aacc;
+      background-color: #0a1a35;
+      padding: 5;
+      border-radius: 4;
+      cursor: pointer;
+      border-width: 1;
+      border-color: #224466;
+    }
+  </style>
+  <container class="root">
+    <text class="title">Achievements</text>
+    <text class="ach" id="ach-0">[ ] First Swing</text>
+    <text class="ach" id="ach-1">[ ] Bullseye</text>
+    <text class="ach" id="ach-2">[ ] Beginner</text>
+    <text class="ach" id="ach-3">[ ] Perfect</text>
+    <text class="ach" id="ach-4">[ ] Perfectionist</text>
+    <text class="ach" id="ach-5">[ ] Quick Solver</text>
+    <text class="ach" id="ach-6">[ ] Efficient</text>
+    <text class="ach" id="ach-7">[ ] Under Par</text>
+    <text class="ach" id="ach-8">[ ] Sniper</text>
+    <text class="ach" id="ach-9">[ ] Sharpshooter</text>
+    <text class="ach" id="ach-10">[ ] Marksman</text>
+    <text class="ach" id="ach-11">[ ] Economist</text>
+    <text class="ach" id="ach-12">[ ] Halfway</text>
+    <text class="ach" id="ach-13">[ ] Graduate</text>
+    <text class="ach" id="ach-14">[ ] Double Hit</text>
+    <text class="ach" id="ach-15">[ ] Triple Hit</text>
+    <text class="ach" id="ach-16">[ ] Swinger</text>
+    <text class="ach" id="ach-17">[ ] Veteran</text>
+    <text class="ach" id="ach-18">[ ] Progressing</text>
+    <text class="ach" id="ach-19">[ ] Advanced</text>
+    <text class="btn-back" id="btn-back">Back</text>
+  </container>
+</panel>

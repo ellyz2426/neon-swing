@@ -1,0 +1,46 @@
+<panel>
+  <style>
+    .root {
+      background-color: rgba(0,4,20,0.92);
+      border-radius: 12;
+      padding: 14;
+      flex-direction: column;
+      gap: 10;
+      align-items: center;
+      border-width: 2;
+      border-color: #ffaa00;
+    }
+    .title {
+      font-size: 20;
+      color: #ffaa00;
+      font-weight: bold;
+    }
+    .btn {
+      font-size: 12;
+      color: #ffffff;
+      background-color: #0a1a35;
+      padding: 7;
+      border-radius: 6;
+      width: 160;
+      text-align: center;
+      cursor: pointer;
+      border-width: 1;
+      border-color: #336699;
+    }
+    .btn-resume {
+      border-color: #00ff88;
+    }
+    .btn-restart {
+      border-color: #ff8800;
+    }
+    .btn-quit {
+      border-color: #ff4444;
+    }
+  </style>
+  <container class="root">
+    <text class="title">Paused</text>
+    <text class="btn btn-resume" id="btn-resume">Resume</text>
+    <text class="btn btn-restart" id="btn-restart">Restart Level</text>
+    <text class="btn btn-quit" id="btn-quit">Quit to Menu</text>
+  </container>
+</panel>

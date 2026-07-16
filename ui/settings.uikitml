@@ -1,0 +1,73 @@
+<panel>
+  <style>
+    .root {
+      background-color: rgba(0,4,20,0.92);
+      border-radius: 12;
+      padding: 14;
+      flex-direction: column;
+      gap: 10;
+      align-items: center;
+      border-width: 2;
+      border-color: #8888ff;
+    }
+    .title {
+      font-size: 18;
+      color: #aabbff;
+      font-weight: bold;
+    }
+    .row {
+      flex-direction: row;
+      gap: 8;
+      align-items: center;
+    }
+    .label {
+      font-size: 12;
+      color: #ccddee;
+      width: 80;
+    }
+    .val {
+      font-size: 12;
+      color: #ffffff;
+      width: 50;
+      text-align: center;
+    }
+    .btn {
+      font-size: 11;
+      color: #ffffff;
+      background-color: #1a2a55;
+      padding: 5;
+      border-radius: 4;
+      cursor: pointer;
+      border-width: 1;
+      border-color: #4466aa;
+      width: 30;
+      text-align: center;
+    }
+    .btn-back {
+      font-size: 10;
+      color: #88aacc;
+      background-color: #0a1a35;
+      padding: 5;
+      border-radius: 4;
+      cursor: pointer;
+      border-width: 1;
+      border-color: #224466;
+    }
+  </style>
+  <container class="root">
+    <text class="title">Settings</text>
+    <container class="row">
+      <text class="label">SFX</text>
+      <text class="btn" id="sfx-down">-</text>
+      <text class="val" id="sfx-val">70%</text>
+      <text class="btn" id="sfx-up">+</text>
+    </container>
+    <container class="row">
+      <text class="label">Music</text>
+      <text class="btn" id="mus-down">-</text>
+      <text class="val" id="mus-val">30%</text>
+      <text class="btn" id="mus-up">+</text>
+    </container>
+    <text class="btn-back" id="btn-back">Back</text>
+  </container>
+</panel>

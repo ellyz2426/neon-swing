@@ -1,0 +1,436 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "How to Play"
+            ],
+            "properties": {
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Goal"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Swing pendulums to hit all orange targets."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Fewer swings = more stars (3 max)."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Controls (Browser)"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Look at a pendulum bob, press Space to grab."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "A/D: rotate swing direction."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "W/S: adjust swing power."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-10"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Space: release to swing. P: pause."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-11"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Controls (VR)"
+            ],
+            "properties": {
+              "class": "section"
+            },
+            "dataUid": "uid-12"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Look at a bob, press Trigger to grab."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-13"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Thumbstick: aim direction and power."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-14"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Trigger: release to swing."
+            ],
+            "properties": {
+              "class": "text"
+            },
+            "dataUid": "uid-15"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Got it!"
+            ],
+            "properties": {
+              "class": "btn-close",
+              "id": "btn-close"
+            },
+            "dataUid": "uid-16"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "backgroundColor": "rgba(0,4,20,0.92)",
+        "borderRadius": 12,
+        "padding": "14",
+        "flexDirection": "column",
+        "gap": "8",
+        "alignItems": "center",
+        "borderWidth": "2",
+        "borderColor": "#00ffff"
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "18",
+        "color": "#00ffff",
+        "fontWeight": "bold"
+      }
+    },
+    "section": {
+      "content": {
+        "fontSize": "12",
+        "color": "#ffaa00",
+        "fontWeight": "bold"
+      }
+    },
+    "text": {
+      "content": {
+        "fontSize": "9",
+        "color": "#ccddee",
+        "width": "100%",
+        "paddingLeft": "8",
+        "paddingRight": "8"
+      }
+    },
+    "btn-close": {
+      "content": {
+        "fontSize": "10",
+        "color": "#88aacc",
+        "backgroundColor": "#0a1a35",
+        "padding": "5",
+        "borderRadius": 4,
+        "cursor": "pointer",
+        "borderWidth": "1",
+        "borderColor": "#224466"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 56,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 12,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 10
+      }
+    },
+    "section": {
+      "start": {
+        "line": 17,
+        "column": 4
+      },
+      "end": {
+        "line": 17,
+        "column": 12
+      }
+    },
+    "text": {
+      "start": {
+        "line": 22,
+        "column": 4
+      },
+      "end": {
+        "line": 22,
+        "column": 9
+      }
+    },
+    "btn-close": {
+      "start": {
+        "line": 29,
+        "column": 4
+      },
+      "end": {
+        "line": 29,
+        "column": 14
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 40,
+        "column": 2
+      },
+      "end": {
+        "line": 55,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 41,
+        "column": 4
+      },
+      "end": {
+        "line": 41,
+        "column": 42
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 42,
+        "column": 4
+      },
+      "end": {
+        "line": 42,
+        "column": 37
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 43,
+        "column": 4
+      },
+      "end": {
+        "line": 43,
+        "column": 72
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 44,
+        "column": 4
+      },
+      "end": {
+        "line": 44,
+        "column": 64
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 45,
+        "column": 4
+      },
+      "end": {
+        "line": 45,
+        "column": 51
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 46,
+        "column": 4
+      },
+      "end": {
+        "line": 46,
+        "column": 74
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 47,
+        "column": 4
+      },
+      "end": {
+        "line": 47,
+        "column": 58
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 48,
+        "column": 4
+      },
+      "end": {
+        "line": 48,
+        "column": 54
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 49,
+        "column": 4
+      },
+      "end": {
+        "line": 49,
+        "column": 64
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 50,
+        "column": 4
+      },
+      "end": {
+        "line": 50,
+        "column": 46
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 51,
+        "column": 4
+      },
+      "end": {
+        "line": 51,
+        "column": 67
+      }
+    },
+    "uid-14": {
+      "start": {
+        "line": 52,
+        "column": 4
+      },
+      "end": {
+        "line": 52,
+        "column": 66
+      }
+    },
+    "uid-15": {
+      "start": {
+        "line": 53,
+        "column": 4
+      },
+      "end": {
+        "line": 53,
+        "column": 56
+      }
+    },
+    "uid-16": {
+      "start": {
+        "line": 54,
+        "column": 4
+      },
+      "end": {
+        "line": 54,
+        "column": 57
+      }
+    }
+  }
+}

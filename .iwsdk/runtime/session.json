@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "sessionId": "944e1994-0499-404c-9e9c-83ebaee1c4e8",
+  "workspaceRoot": "/home/hatch/workspace/neon-swing",
+  "pid": 8871,
+  "port": 5173,
+  "localUrl": "http://localhost:5173/",
+  "networkUrls": [
+    "http://198.19.0.2:5173/"
+  ],
+  "aiMode": "agent",
+  "browser": {
+    "status": "connected",
+    "connected": true,
+    "commandReady": true,
+    "connectedClientCount": 1,
+    "lastTransitionAt": "2026-07-16T07:27:49.945Z",
+    "lastBridgeConnectedAt": "2026-07-16T07:27:29.558Z",
+    "lastCommandReadyAt": "2026-07-16T07:27:49.945Z"
+  },
+  "registeredAt": "2026-07-16T07:24:05.661Z",
+  "updatedAt": "2026-07-16T07:27:49.948Z"
+}

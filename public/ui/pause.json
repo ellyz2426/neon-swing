@@ -1,0 +1,239 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Paused"
+            ],
+            "properties": {
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Resume"
+            ],
+            "properties": {
+              "class": "btn btn-resume",
+              "id": "btn-resume"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Restart Level"
+            ],
+            "properties": {
+              "class": "btn btn-restart",
+              "id": "btn-restart"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Quit to Menu"
+            ],
+            "properties": {
+              "class": "btn btn-quit",
+              "id": "btn-quit"
+            },
+            "dataUid": "uid-6"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "backgroundColor": "rgba(0,4,20,0.92)",
+        "borderRadius": 12,
+        "padding": "14",
+        "flexDirection": "column",
+        "gap": "10",
+        "alignItems": "center",
+        "borderWidth": "2",
+        "borderColor": "#ffaa00"
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "20",
+        "color": "#ffaa00",
+        "fontWeight": "bold"
+      }
+    },
+    "btn": {
+      "content": {
+        "fontSize": "12",
+        "color": "#ffffff",
+        "backgroundColor": "#0a1a35",
+        "padding": "7",
+        "borderRadius": 6,
+        "width": "160",
+        "textAlign": "center",
+        "cursor": "pointer",
+        "borderWidth": "1",
+        "borderColor": "#336699"
+      }
+    },
+    "btn-resume": {
+      "content": {
+        "borderColor": "#00ff88"
+      }
+    },
+    "btn-restart": {
+      "content": {
+        "borderColor": "#ff8800"
+      }
+    },
+    "btn-quit": {
+      "content": {
+        "borderColor": "#ff4444"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 45,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 12,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 10
+      }
+    },
+    "btn": {
+      "start": {
+        "line": 17,
+        "column": 4
+      },
+      "end": {
+        "line": 17,
+        "column": 8
+      }
+    },
+    "btn-resume": {
+      "start": {
+        "line": 29,
+        "column": 4
+      },
+      "end": {
+        "line": 29,
+        "column": 15
+      }
+    },
+    "btn-restart": {
+      "start": {
+        "line": 32,
+        "column": 4
+      },
+      "end": {
+        "line": 32,
+        "column": 16
+      }
+    },
+    "btn-quit": {
+      "start": {
+        "line": 35,
+        "column": 4
+      },
+      "end": {
+        "line": 35,
+        "column": 13
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 39,
+        "column": 2
+      },
+      "end": {
+        "line": 44,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 40,
+        "column": 4
+      },
+      "end": {
+        "line": 40,
+        "column": 37
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 41,
+        "column": 4
+      },
+      "end": {
+        "line": 41,
+        "column": 62
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 42,
+        "column": 4
+      },
+      "end": {
+        "line": 42,
+        "column": 71
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 43,
+        "column": 4
+      },
+      "end": {
+        "line": 43,
+        "column": 64
+      }
+    }
+  }
+}

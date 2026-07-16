@@ -1,0 +1,81 @@
+<panel>
+  <style>
+    .root {
+      background-color: rgba(0,4,20,0.92);
+      border-radius: 12;
+      padding: 12;
+      flex-direction: column;
+      gap: 4;
+      align-items: center;
+      border-width: 2;
+      border-color: #00aaff;
+    }
+    .title {
+      font-size: 18;
+      color: #00ffff;
+      font-weight: bold;
+    }
+    .level-grid {
+      flex-direction: column;
+      gap: 3;
+      width: 100%;
+    }
+    .level-row {
+      flex-direction: row;
+      gap: 4;
+      justify-content: center;
+    }
+    .lvl {
+      font-size: 9;
+      color: #ccddee;
+      background-color: #0a1a35;
+      padding: 4;
+      border-radius: 4;
+      width: 140;
+      cursor: pointer;
+      border-width: 1;
+      border-color: #224466;
+    }
+    .btn-back {
+      font-size: 10;
+      color: #88aacc;
+      background-color: #0a1a35;
+      padding: 5;
+      border-radius: 4;
+      cursor: pointer;
+      border-width: 1;
+      border-color: #224466;
+    }
+  </style>
+  <container class="root">
+    <text class="title">Select Level</text>
+    <container class="level-grid">
+      <container class="level-row">
+        <text class="lvl" id="lvl-0">1. First Swing</text>
+        <text class="lvl" id="lvl-1">2. Both Ways</text>
+        <text class="lvl" id="lvl-2">3. High Reach</text>
+      </container>
+      <container class="level-row">
+        <text class="lvl" id="lvl-3">4. Twins</text>
+        <text class="lvl" id="lvl-4">5. Depth</text>
+        <text class="lvl" id="lvl-5">6. Diagonal</text>
+      </container>
+      <container class="level-row">
+        <text class="lvl" id="lvl-6">7. Trio</text>
+        <text class="lvl" id="lvl-7">8. Long and Short</text>
+        <text class="lvl" id="lvl-8">9. Cross</text>
+      </container>
+      <container class="level-row">
+        <text class="lvl" id="lvl-9">10. Height Ladder</text>
+        <text class="lvl" id="lvl-10">11. Diamond</text>
+        <text class="lvl" id="lvl-11">12. Precision</text>
+      </container>
+      <container class="level-row">
+        <text class="lvl" id="lvl-12">13. Cluster</text>
+        <text class="lvl" id="lvl-13">14. Sweep</text>
+        <text class="lvl" id="lvl-14">15. Grand Finale</text>
+      </container>
+    </container>
+    <text class="btn-back" id="btn-back">Back to Menu</text>
+  </container>
+</panel>

@@ -1,0 +1,18 @@
+
+> neon-swing@1.0.0 dev:runtime
+> vite
+
+🚀 Generating initial UIKitML files for dev server...
+👁️  UIKitML file watcher started - monitoring for changes...
+7:24:05 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+
+  VITE v7.3.6  ready in 2389 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://198.19.0.2:5173/
+🖥️  IWSDK: Using SwiftShader (software rendering) — no GPU detected
+[browser] [PanelUISystem] Error loading panel for entity 17: SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+7:26:53 AM [vite] (client) page reload src/ui.ts
+🗑️ UIKitML file unlink: ui/achievements.uikitml
+➕ UIKitML file add: ui/achvlist.uikitml
+✅ UIKitML file recompiled: achvlist.uikitml
